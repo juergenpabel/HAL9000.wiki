@@ -1,5 +1,5 @@
 # Showcase: Installer
-[![Showcase: Installer](https://github.com/juergenpabel/HAL9000/assets/10247963/6b973c51-f99e-472d-92c8-61cf6d46e7b9)](https://github.com/juergenpabel/HAL9000/assets/10247963/0a2fb260-d323-4410-91fa-b5286f936e6c)
+[![Showcase: Installer](https://github.com/juergenpabel/HAL9000/assets/10247963/3d4762b4-c8bd-41e6-9ab8-2494c131848f)](https://github.com/juergenpabel/HAL9000/assets/10247963/0a2fb260-d323-4410-91fa-b5286f936e6c)
 
 # Showcase: Startup
 [![Showcase: Startup]](https://github.com/juergenpabel/HAL9000/assets/10247963/7aae5c48-9dd3-41f5-bf87-ebd6ef003378)
