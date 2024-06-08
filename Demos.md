@@ -1,12 +1,8 @@
 # Showcase: Installer
-[![Showcase: Installer]](https://github.com/juergenpabel/HAL9000/assets/10247963/f9f8a04a-12f5-4eae-babd-fe5b77d6126f)
-
-
-
+[![Showcase: Installer]](https://github.com/juergenpabel/HAL9000/assets/10247963/0a2fb260-d323-4410-91fa-b5286f936e6c)
 
 # Showcase: Startup
 [![Showcase: Startup]](https://github.com/juergenpabel/HAL9000/assets/10247963/7aae5c48-9dd3-41f5-bf87-ebd6ef003378)
-
 
 # Showcase: HTML User-Interface
 **TODO**
