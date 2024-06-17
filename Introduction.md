@@ -42,4 +42,4 @@ The installed container images comes with a few "demo" commands. Multiple comman
 
 tl;dr: 
 - Option 1: Use the "console" HTML user-interface on port 8080, first screen in the first column (warning: these changes aren't persisted).
-- Option 2: SSH into the system, switch to the application user (`sudo -i -u hal9000`) and edit kalliope's configuration in `~/HAL9000/kalliope` (refer to [kalliope's documentation](https://kalliope-project.github.io/kalliope/getting-started/) for guidance). The podman container 'hal9000-kalliope' needs to be restarted for changes to become effective (reboot the system or `systemctl --user restart pod-hal9000` as user hal9000).
+- Option 2: SSH into the system, switch to the application user (`sudo -i -u hal9000`) and edit kalliope's configuration in `~/HAL9000/kalliope` (refer to [kalliope's documentation](https://kalliope-project.github.io/kalliope/getting-started/) for guidance). The podman container 'hal9000-kalliope' needs to be restarted for changes to become effective (reboot the system or `systemctl --user restart pod-hal9000.service` as user hal9000).
