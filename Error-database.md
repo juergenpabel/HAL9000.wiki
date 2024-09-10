@@ -3,7 +3,7 @@
 * **1**xx = Service: brain
 * **2**xx = Service: frontend
 * **3**xx = Service: kalliope
-* **4**xx = Service: console
+* **4**xx = [Service: console](#error-codes--service-kalliope)
 
 ## Error-codes: System startup
 **TODO**
@@ -37,7 +37,7 @@
 * **22**x = frontend "flet"  
 **TODO**
 
-## Error-codes: Service kalliope (**3**xx)
+## Error-codes: Service kalliope
 **TODO**
 * **30**x = daemon
 * **31**x = module wake-word
