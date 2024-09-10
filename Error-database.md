@@ -7,18 +7,8 @@ The numbering scheme is laid out such that:
 * the second digit (x**X**x) represents a subsystem within the service component
 * the third digit (xx**X**) represents a specific error scenario
 
-## Error-codes: System startup
-* **01**x = Daemon: brain
-  * **010** = daemon not started (podman container "hal9000-brain" not running?)
-* **02**x = Daemon: frontend
-  * **020** = daemon not started (podman container "hal9000-frontend" not running?)
-* **03**x = Daemon: kalliope
-  * **030** = daemon not started (podman container "hal9000-kalliope" not running?)
-* **04**x = Daemon: console
-  * **040** = daemon not started (podman container "hal9000-console" not running?)
-
 ## Error-codes: Service brain
-* **100** = daemon not started (podman container "hal9000-brain" not running?)
+* **100** = daemon not started (podman container "hal9000-brain" not running?)  
 **TODO**
 * **11**x = plugin brain
 * **12**x = plugin frontend
@@ -28,7 +18,7 @@ The numbering scheme is laid out such that:
 * **16**x = plugin script
 
 ## Error-codes: Service frontend
-* **200** = daemon not started (podman container "hal9000-frontend" not running?)
+* **200** = daemon not started (podman container "hal9000-frontend" not running?)  
 **TODO**
 * **21**x = frontend "arduino"
   * 211 = Board initialization (currently not used)
@@ -43,7 +33,7 @@ The numbering scheme is laid out such that:
 **TODO**
 
 ## Error-codes: Service kalliope
-* **300** = daemon not started (podman container "hal9000-kalliope" not running?)
+* **300** = daemon not started (podman container "hal9000-kalliope" not running?)  
 **TODO**
 * **31**x = module wake-word
 * **32**x = module stt
@@ -51,5 +41,5 @@ The numbering scheme is laid out such that:
 * **34**x = module tts
 
 ## Error-codes: Service console
-* **400** = daemon not started (podman container "hal9000-console" not running?)
+* **400** = daemon not started (podman container "hal9000-console" not running?)  
 **TODO**
