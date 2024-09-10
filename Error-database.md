@@ -21,14 +21,14 @@ The numbering scheme is laid out such that:
 * **200** = daemon not started (podman container "hal9000-frontend" not running?)  
 **TODO**
 * **21**x = frontend "arduino"
-  * 211 = Board initialization (currently not used)
-  * 212 = LittleFS filesystem error
-  * 213 = Board configuration (JSON syntax or data error, like I2C configuration missing/wrong, ...)
-  * 214 = Application configuration (JSON syntax or data error; most likely due to a bug in the firmware or some littlefs filesystem corruption)
-  * 215 = Application settings load/save error (INI syntax error; most likely due to a bug in the firmware when saving settings or in the service frontend by sending invalid configuration data)
-  * 216 = Serial communications: missing/invalid key/value (probably an error in the service 'frontend')
-  * 217 = GUI screen/animations: (JSON syntax or data error)
-  * 218 = I2C issue talking to the MCP23x17
+  * **211** = Board initialization (currently not used)
+  * **212** = LittleFS filesystem error
+  * **213** = Board configuration (JSON syntax or data error, like I2C configuration missing/wrong, ...)
+  * **214** = Application configuration (JSON syntax or data error; most likely due to a bug in the firmware or some littlefs filesystem corruption)
+  * **215** = Application settings load/save error (INI syntax error; most likely due to a bug in the firmware when saving settings or in the service frontend by sending invalid configuration data)
+  * **216** = Serial communications: missing/invalid key/value (probably an error in the service 'frontend')
+  * **217** = GUI screen/animations: (JSON syntax or data error)
+  * **218** = I2C issue talking to the MCP23x17
 * **22**x = frontend "flet"  
 **TODO**
 
