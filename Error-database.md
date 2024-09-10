@@ -1,9 +1,9 @@
 # Error-codes: Numbering scheme
-* **0**xx = [System startup](#error-codes--system-startup)
+* **0**xx = [System startup](#error-codes-system-startup)
 * **1**xx = Service: brain
 * **2**xx = Service: frontend
 * **3**xx = Service: kalliope
-* **4**xx = [Service: console](#error-codes--service-kalliope)
+* **4**xx = [Service: console](#error-codes-service-kalliope)
 
 ## Error-codes: System startup
 **TODO**
