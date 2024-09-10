@@ -9,17 +9,21 @@ The numbering scheme is laid out such that:
 
 # Error-codes: Service brain
 * **100** = daemon not started (podman container "hal9000-brain" not running?)  
+* **11**x = plugin brain  
 **TODO**
-* **11**x = plugin brain
-* **12**x = plugin frontend
-* **13**x = plugin kalliope
-* **14**x = plugin mqtt
-* **15**x = plugin enclosure
-* **16**x = plugin script
+* **12**x = plugin frontend  
+**TODO**
+* **13**x = plugin kalliope  
+**TODO**
+* **14**x = plugin mqtt  
+**TODO**
+* **15**x = plugin enclosure  
+**TODO**
+* **16**x = plugin script  
+**TODO**
 
 # Error-codes: Service frontend
-* **200** = daemon not started (podman container "hal9000-frontend" not running?)  
-**TODO**
+* **200** = daemon not started (podman container "hal9000-frontend" not running?)
 * **21**x = frontend "arduino"
   * **211** = Board initialization (currently not used)
   * **212** = LittleFS filesystem error
@@ -33,12 +37,15 @@ The numbering scheme is laid out such that:
 **TODO**
 
 # Error-codes: Service kalliope
-* **300** = daemon not started (podman container "hal9000-kalliope" not running?)  
+* **300** = daemon not started (podman container "hal9000-kalliope" not running?)
+* **31**x = module wake-word  
 **TODO**
-* **31**x = module wake-word
-* **32**x = module stt
-* **33**x = module skill
-* **34**x = module tts
+* **32**x = module Speech-to-Text (STT)  
+**TODO**
+* **33**x = module skill  
+**TODO**
+* **34**x = module Text-to-Speech (TTS)  
+**TODO**
 
 # Error-codes: Service console
 * **400** = daemon not started (podman container "hal9000-console" not running?)  
