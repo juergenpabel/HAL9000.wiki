@@ -1,13 +1,13 @@
 # Introduction
 This page lists all error codes that might just happen and are shown on the HAL9000s display (and in the log files of the services). The error numbers are 3-digits and each digit has a contextual meaning (just read on...). The individual error descriptions and guidance for resolving the error are documented in the wiki of the language-resource repository (currently [`HAL9000-demo-en_US`](https://github.com/juergenpabel/HAL9000-demo-en_US/wiki) and [`HAL9000-demo-de_DE`](https://github.com/juergenpabel/HAL9000-demo-de_DE/wiki) are provided).
 
-# Error-codes: Numbering scheme
+## Error-codes: Numbering scheme
 The numbering scheme is laid out such that:
 * the first digit (**X**xx) represents the service component
 * the second digit (x**X**x) represents a subsystem within the service component
 * the third digit (xx**X**) represents a specific error scenario
 
-## Error-codes: Service brain
+# Error-codes: Service brain
 * **100** = daemon not started (podman container "hal9000-brain" not running?)  
 **TODO**
 * **11**x = plugin brain
@@ -17,7 +17,7 @@ The numbering scheme is laid out such that:
 * **15**x = plugin enclosure
 * **16**x = plugin script
 
-## Error-codes: Service frontend
+# Error-codes: Service frontend
 * **200** = daemon not started (podman container "hal9000-frontend" not running?)  
 **TODO**
 * **21**x = frontend "arduino"
@@ -32,7 +32,7 @@ The numbering scheme is laid out such that:
 * **22**x = frontend "flet"  
 **TODO**
 
-## Error-codes: Service kalliope
+# Error-codes: Service kalliope
 * **300** = daemon not started (podman container "hal9000-kalliope" not running?)  
 **TODO**
 * **31**x = module wake-word
@@ -40,6 +40,6 @@ The numbering scheme is laid out such that:
 * **33**x = module skill
 * **34**x = module tts
 
-## Error-codes: Service console
+# Error-codes: Service console
 * **400** = daemon not started (podman container "hal9000-console" not running?)  
 **TODO**
