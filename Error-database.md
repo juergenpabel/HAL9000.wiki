@@ -47,3 +47,7 @@
 * **32**x = module stt
 * **33**x = module skill
 * **34**x = module tts
+
+## Error-codes: Service console
+* **40**x = [startup](#error-codes-system-startup)  
+**TODO**
