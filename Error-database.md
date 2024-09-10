@@ -1,20 +1,23 @@
 # Error-codes: Numbering scheme
 * **0**xx = [System startup](#error-codes-system-startup)
-* **1**xx = Service: brain
-* **2**xx = Service: frontend
-* **3**xx = Service: kalliope
-* **4**xx = [Service: console](#error-codes-service-kalliope)
+* **1**xx = [Service: brain](#error-codes-service-brain)
+* **2**xx = [Service: frontend](#error-codes-service-frontend)
+* **3**xx = [Service: kalliope](#error-codes-service-kalliope)
+* **4**xx = [Service: console](#error-codes-service-console)
 
 ## Error-codes: System startup
-**TODO**
-* **1**xx = brain daemon
-* **2**xx = frontend daemon
-* **3**xx = kalliope daemon
-* **4**xx = console daemon
+* **01**x = Daemon: brain
+  * **010** = daemon not started (podman container "hal9000-brain" not running?)
+* **02**x = Daemon: frontend
+  * **020** = daemon not started (podman container "hal9000-frontend" not running?)
+* **03**x = Daemon: kalliope
+  * **030** = daemon not started (podman container "hal9000-kalliope" not running?)
+* **04**x = Daemon: console
+  * **040** = daemon not started (podman container "hal9000-console" not running?)
 
-## Error-codes: Service brain (**1**xx)
+## Error-codes: Service brain
+* **10**x = [startup](#error-codes-system-startup)  
 **TODO**
-* **10**x = daemon
 * **11**x = plugin brain
 * **12**x = plugin frontend
 * **13**x = plugin kalliope
@@ -22,8 +25,8 @@
 * **15**x = plugin enclosure
 * **16**x = plugin script
 
-## Error-codes: Service frontend (**2**xx)
-* **20**x = daemon  
+## Error-codes: Service frontend
+* **20**x = [startup](#error-codes-system-startup)  
 **TODO**
 * **21**x = frontend "arduino"
   * 211 = Board initialization (currently not used)
@@ -38,10 +41,9 @@
 **TODO**
 
 ## Error-codes: Service kalliope
+* **30**x = [startup](#error-codes-system-startup)  
 **TODO**
-* **30**x = daemon
 * **31**x = module wake-word
 * **32**x = module stt
 * **33**x = module skill
 * **34**x = module tts
-
