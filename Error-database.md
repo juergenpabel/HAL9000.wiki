@@ -1,11 +1,11 @@
 # Error-codes: Numbering scheme
-* **0**xx = System startup
+* **0**xx = [System startup](#error-codes:-system-startup)
 * **1**xx = Service: brain
 * **2**xx = Service: frontend
 * **3**xx = Service: kalliope
 * **4**xx = Service: console
 
-## Error-codes: System startup (**0**xx)
+## Error-codes: System startup
 **TODO**
 * **1**xx = brain daemon
 * **2**xx = frontend daemon
