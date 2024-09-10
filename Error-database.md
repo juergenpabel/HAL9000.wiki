@@ -1,7 +1,7 @@
 # Introduction
 This page lists all error codes that might just happen and are shown on the HAL9000s display (and in the log files of the services). The error numbers are 3-digits and each digit has a contextual meaning (just read on...). The individual error descriptions and guidance for resolving the error are documented in the wiki of the language-resource repository (currently [`HAL9000-demo-en_US`](https://github.com/juergenpabel/HAL9000-demo-en_US/wiki) and [`HAL9000-demo-de_DE`](https://github.com/juergenpabel/HAL9000-demo-de_DE/wiki) are provided).
 
-## Error-codes: Numbering scheme
+## Numbering scheme
 The numbering scheme is laid out such that:
 * the first digit (**X**xx) represents the service component
 * the second digit (x**X**x) represents a subsystem within the service component
