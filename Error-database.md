@@ -7,6 +7,14 @@ The numbering scheme is laid out such that:
 * the second digit (x**X**x) represents a subsystem within the service component
 * the third digit (xx**X**) represents a specific error scenario
 
+The following sections list all the error-codes per service component (first digit), these are:
+* **1**xx = Service brain
+* **2**xx = Service frontend
+* **3**xx = Service kalliope
+* **4**xx = Service console
+And than there is one more top-level (first digit) error-code category: software bugs (known or unknown - but sometimes expectable):
+* **9**xx = Software bugs
+
 # Error-codes: Service brain
 * **100** = daemon not started (podman container "hal9000-brain" not running?)  
 * **11**x = plugin brain  
@@ -49,4 +57,12 @@ The numbering scheme is laid out such that:
 
 # Error-codes: Service console
 * **400** = daemon not started (podman container "hal9000-console" not running?)  
+**TODO**
+
+# Error-codes: Software bugs
+* **911** = service component brain: a plugin did not implement `runlevel_error()`
+* **921** = service component frontend: frontend 'flet' doesn't show (gui) screen 'animations'
+* **922** = service component frontend: frontend 'flet' doesn't implement a requested screen functionality
+* **923** = service component frontend: frontend 'flet' doesn't implement a requested overlay functionality
+* **924** = service component frontend: frontend 'flet' doesn't implement a requested command
 **TODO**
