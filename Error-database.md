@@ -25,8 +25,8 @@ The numbering scheme is laid out such that:
 # Error-codes: Service frontend
 * **200** = daemon not started (podman container "hal9000-frontend" not running?)
 * **21**x = frontend "arduino"
-  * **211** = Board initialization (currently not used)
-  * **212** = LittleFS filesystem error
+  * **211** = Board initialization (this really shouldn't happen with the supported boards, but who knows...)
+  * **212** = LittleFS filesystem error (filesystem mount issue or some other issue; most likely due to a bug in the firmware or some littlefs filesystem corruption)
   * **213** = Board configuration (JSON syntax or data error, like I2C configuration missing/wrong, ...)
   * **214** = Application configuration (JSON syntax or data error; most likely due to a bug in the firmware or some littlefs filesystem corruption)
   * **215** = Application settings load/save error (INI syntax error; most likely due to a bug in the firmware when saving settings or in the service frontend by sending invalid configuration data)
