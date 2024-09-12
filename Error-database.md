@@ -64,5 +64,5 @@ And than there is one more top-level (first digit) error-code category: software
 * **921** = service component frontend: frontend 'flet' doesn't show (gui) screen 'animations'
 * **922** = service component frontend: frontend 'flet' doesn't implement a requested screen functionality
 * **923** = service component frontend: frontend 'flet' doesn't implement a requested overlay functionality
-* **924** = service component frontend: frontend 'flet' doesn't implement a requested command
+* **924** = service component frontend: frontend 'flet' doesn't implement a requested command  
 **TODO**
