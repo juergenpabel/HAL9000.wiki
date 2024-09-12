@@ -33,6 +33,7 @@ And than there is one more top-level (first digit) error-code category: software
 # Error-codes: Service frontend
 * **200** = daemon not started (podman container "hal9000-frontend" not running?)
 * **21**x = frontend "arduino"
+  * **210** = Serial communications: No connection to host (the arduino perceives the serial link to be dead; most likely the service 'frontend' isn't running or it can't access `/dev/ttyHAL9000`)
   * **211** = Board initialization (this really shouldn't happen with the supported boards, but who knows...)
   * **212** = LittleFS filesystem error (filesystem mount issue or some other issue; most likely due to a bug in the firmware or some littlefs filesystem corruption)
   * **213** = Board configuration (JSON syntax or data error, like I2C configuration missing/wrong, ...)
