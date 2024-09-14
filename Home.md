@@ -2,8 +2,7 @@ For now, this is mostly a skeleton - content will come, eventually...
 
 
 **Topics**
-* [Introduction](Introduction)
-* [Demos](Demos)
+* [[Demos]]
 * For Users
   * Installation
   * Configuration
