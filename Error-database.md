@@ -42,6 +42,7 @@ And than there is one more top-level (first digit) error-code category: software
   * **216** = Serial communications: missing/invalid key/value (probably an error in the service 'frontend')
   * **217** = GUI screen/animations: (JSON syntax or data error)
   * **218** = I2C issue talking to the MCP23x17
+  * **219** = Application runtime error: could be anything - but for sure it's a BUG, please open a github issue
 * **22**x = frontend "flet"  
 **TODO**
 
